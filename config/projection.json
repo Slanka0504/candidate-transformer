@@ -1,0 +1,93 @@
+{
+    "include_metadata": true,
+
+    "drop_empty": false,
+
+    "fields": [
+
+        {
+            "output": "candidate_name",
+            "from": "full_name",
+            "required": true,
+            "default": "Unknown"
+        },
+
+        {
+            "output": "emails",
+            "from": "emails",
+            "required": true,
+            "default": []
+        },
+
+        {
+            "output": "phones",
+            "from": "phones",
+            "required": false,
+            "default": []
+        },
+
+        {
+            "output": "location",
+            "from": "location",
+            "required": false,
+            "default": ""
+        },
+
+        {
+            "output": "headline",
+            "from": "headline",
+            "required": false,
+            "default": ""
+        },
+
+        {
+            "output": "skills",
+            "from": "skills",
+            "required": false,
+            "default": []
+        },
+
+        {
+            "output": "years_experience",
+            "from": "years_experience",
+            "required": false,
+            "default": 0
+        },
+
+        {
+            "output": "education",
+            "from": "education",
+            "required": false,
+            "default": []
+        },
+
+        {
+            "output": "experience",
+            "from": "experience",
+            "required": false,
+            "default": []
+        },
+
+        {
+            "output": "github",
+            "from": "links.github",
+            "required": false,
+            "default": ""
+        },
+
+        {
+            "output": "linkedin",
+            "from": "links.linkedin",
+            "required": false,
+            "default": ""
+        },
+
+        {
+            "output": "certifications",
+            "from": "certifications",
+            "required": false,
+            "default": []
+        }
+
+    ]
+}

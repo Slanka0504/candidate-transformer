@@ -1,0 +1,80 @@
+{
+    "aliases": {
+
+        "aws": "AWS",
+        "amazon web services": "AWS",
+
+        "js": "JavaScript",
+        "javascript": "JavaScript",
+
+        "py": "Python",
+        "python3": "Python",
+
+        "docker container": "Docker",
+
+        "k8s": "Kubernetes",
+        "kubernetes cluster": "Kubernetes",
+
+        "postgres": "PostgreSQL",
+        "postgresql": "PostgreSQL",
+
+        "mysql": "MySQL",
+
+        "git version control": "Git",
+
+        "rest api": "REST",
+        "restful api": "REST",
+
+        "spring": "Spring Boot",
+        "springboot": "Spring Boot"
+    },
+
+    "known_skills": [
+
+        "Python",
+        "Java",
+        "JavaScript",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+
+        "Git",
+
+        "REST",
+
+        "Spring Boot",
+
+        "Flask",
+
+        "FastAPI",
+
+        "Django",
+
+        "React",
+
+        "Node.js",
+
+        "MongoDB",
+
+        "Redis",
+
+        "RabbitMQ",
+
+        "Kafka",
+
+        "Jenkins",
+
+        "GitHub Actions",
+
+        "Terraform",
+
+        "Azure",
+
+        "GCP"
+    ]
+}

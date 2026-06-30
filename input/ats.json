@@ -1,0 +1,25 @@
+{
+    "full_name": "Sanjana Lanka",
+
+    "emails": [
+        "sanjanalanka05@gmail.com"
+    ],
+
+    "phones": [
+        "6281355396"
+    ],
+
+    "skills": [
+        "Java",
+        "Docker",
+        "Amazon Web Services",
+        "REST API"
+    ],
+
+    "headline": "Backend Developer",
+
+    "links": {
+        "github": "https://github.com/Slanka0504",
+        "linkedin": "https://www.linkedin.com/in/sanjana-lanka/ "
+    }
+}

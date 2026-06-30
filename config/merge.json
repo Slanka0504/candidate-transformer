@@ -1,0 +1,45 @@
+{
+    "full_name": {
+        "strategy": "longest"
+    },
+
+    "emails": {
+        "strategy": "union"
+    },
+
+    "phones": {
+        "strategy": "union"
+    },
+
+    "location": {
+        "strategy": "prefer_primary"
+    },
+
+    "headline": {
+        "strategy": "prefer_primary"
+    },
+
+    "skills": {
+        "strategy": "union"
+    },
+
+    "years_experience": {
+        "strategy": "maximum"
+    },
+
+    "experience": {
+        "strategy": "union"
+    },
+
+    "education": {
+        "strategy": "union"
+    },
+
+    "links": {
+        "strategy": "merge_dict"
+    },
+
+    "certifications": {
+        "strategy": "union"
+    }
+}

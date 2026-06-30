@@ -1,0 +1,122 @@
+{
+    "candidate_name": {
+        "value": "Sanjana Lanka",
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "emails": {
+        "value": [
+            "sanjanalanka05@gmail.com"
+        ],
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "phones": {
+        "value": [
+            "+916281355396"
+        ],
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "location": {
+        "value": "",
+        "confidence": 0.95,
+        "sources": [
+            "ATS"
+        ]
+    },
+    "headline": {
+        "value": "Backend Developer",
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "skills": {
+        "value": [
+            "AWS",
+            "Docker",
+            "Git",
+            "Java",
+            "Kubernetes",
+            "REST"
+        ],
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "years_experience": {
+        "value": 0,
+        "confidence": 0.9,
+        "sources": [
+            "ATS"
+        ]
+    },
+    "education": {
+        "value": [
+            "12th Standard |Delhi Public School | CBSE Cumulative GPA: 83.5%",
+            "BTech CSE (Cybersecurity and Digital Forensics) CGPA: 8.6/10 Expected May 2026",
+            "VIT Bhopal University Bhopal, Madhya Pradesh"
+        ],
+        "confidence": 0.9500000000000001,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "experience": {
+        "value": [
+            "10 APIs for the Rakuten wallet ecosystem.",
+            "Technical Intern, Rakuten India November 2025 onwards",
+            "performance bottlenecks across multiple environments.",
+            "seamless integration into CI/CD pipelines.",
+            "\u25cf Developed a distributed Master-Slave architecture in Java to simulate high-concurrency traffic and identify",
+            "\u25cf Engineered a scalable performance testing framework using Java and Maven to benchmark and optimize the top",
+            "\u25cf Optimizing testing infrastructure by containerizing Java-based suites with Docker and Kubernetes, ensuring",
+            "\u25cf Working on building and maintaining secure distributed systems, using Java, Quarkus and REST."
+        ],
+        "confidence": 0.9500000000000001,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "github": {
+        "value": "https://github.com/Slanka0504",
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "linkedin": {
+        "value": "https://www.linkedin.com/in/sanjana-lanka",
+        "confidence": 1.0,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    },
+    "certifications": {
+        "value": [
+            "CompTIA Security+ Certified"
+        ],
+        "confidence": 0.9500000000000001,
+        "sources": [
+            "ATS",
+            "Resume"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "source_scores": {
+        "ATS": 0.95,
+        "Resume": 0.85
+    },
+
+    "confirmation_bonus": 0.05,
+
+    "conflict_penalty": 0.10,
+
+    "minimum_confidence": 0.30,
+
+    "maximum_confidence": 1.00
+}
